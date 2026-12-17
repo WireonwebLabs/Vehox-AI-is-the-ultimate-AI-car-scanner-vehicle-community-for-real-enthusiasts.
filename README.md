@@ -2,7 +2,7 @@
 
 **Vehox AI** identifies cars, motorcycles, trucks, SUVs and EVs from a photo. Get make, model, year, specs and price information, then explore **Rides**, a short-video feed for car enthusiasts.
 
-[**Download VEHOX APP](https://github.com/WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts./releases) · [Website](https://wireonweblabs.netlify.app/app/vehox)
+[**Download VEHOX APP**](https://github.com/WireonwebLabs/Vehox-AI-is-the-ultimate-AI-car-scanner-vehicle-community-for-real-enthusiasts./releases) · [Website](https://wireonweblabs.netlify.app/app/vehox)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/83a712aa-bee3-43b3-8dd5-d94e66fe9b89" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
