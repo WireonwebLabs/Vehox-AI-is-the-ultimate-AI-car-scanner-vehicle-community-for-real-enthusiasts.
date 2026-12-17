@@ -6,12 +6,17 @@
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/83a712aa-bee3-43b3-8dd5-d94e66fe9b89" width="100%" alt="Vehox AI car scanner and vehicle identifier app banner">
-  <img src="https://github.com/user-attachments/assets/ae7b919d-6893-4b3a-8107-9c1de4a66fde" width="230" alt="Vehox AI car identifier app - screenshot 1">
-  <img src="https://github.com/user-attachments/assets/63abfb48-0a86-4c12-a37a-cb3079912c41" width="230" alt="Vehox AI car identifier app - screenshot 2">
-  <img src="https://github.com/user-attachments/assets/63e76073-4ad7-45e3-a44a-84d4814ed3d4" width="230" alt="Vehox AI car identifier app - screenshot 3">
-  <img src="https://github.com/user-attachments/assets/8ef24da9-14c7-482a-8f05-47c0d5a31898" width="230" alt="Vehox AI car identifier app - screenshot 4">
-  <img src="https://github.com/user-attachments/assets/6b454390-c92e-41d6-a20a-3ab5daa0e771" width="230" alt="Vehox AI car identifier app - screenshot 5">
-</p>
+
+  <img width="230" alt="1" src="https://github.com/user-attachments/assets/8573a3ae-cbe1-4e3a-ab28-cc0a5b53fae1" />
+  <img width="230" alt="2" src="https://github.com/user-attachments/assets/c609f3ab-4dbc-4937-88d3-637054aff259" />
+  <img width="230" alt="3" src="https://github.com/user-attachments/assets/fd9e2db8-0492-408c-8fe7-66baeb5a2160" />
+  <img width="230" alt="4" src="https://github.com/user-attachments/assets/8f3f617f-e49e-46c2-9f4b-f65889acc58f" />
+  <img width="230" alt="5" src="https://github.com/user-attachments/assets/26ae554f-618b-478c-87db-890e3de90d8a" />
+  <img width="230" alt="6" src="https://github.com/user-attachments/assets/c795d241-1e76-4401-90db-592a13bb9711" />
+  <img width="230" alt="7" src="https://github.com/user-attachments/assets/4da95e59-1222-4fa7-a04f-d1296e8646c3" />
+  <img width="230" alt="8" src="https://github.com/user-attachments/assets/76f8e1cc-327c-41f2-9313-edf1db9b518a" />
+
+ </p>
 
 ## Features
 
